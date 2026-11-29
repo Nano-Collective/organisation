@@ -96,9 +96,9 @@ export function RosterFeature() {
           <span>Beta · Open source · MIT</span>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2">
+        <div className="grid grid-cols-1 xl:grid-cols-2">
           {/* Pitch */}
-          <div className="p-6 sm:p-8 lg:p-12 space-y-6 sm:space-y-8 lg:border-r border-foreground/20">
+          <div className="p-6 sm:p-8 lg:p-12 space-y-6 sm:space-y-8 xl:border-r border-foreground/20">
             <div className="space-y-4">
               <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05]">
                 Roster.{" "}
@@ -117,16 +117,16 @@ export function RosterFeature() {
               </p>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
               <a
                 href={ROSTER_URL}
-                className="inline-flex h-12 items-center justify-center rounded-none bg-[#0000EE] dark:bg-foreground px-8 text-sm font-semibold tracking-wide text-white dark:text-background transition-colors hover:bg-[#0000EE]/90 dark:hover:bg-foreground/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                className="inline-flex h-12 items-center justify-center whitespace-nowrap rounded-none bg-[#0000EE] dark:bg-foreground px-8 text-sm font-semibold tracking-wide text-white dark:text-background transition-colors hover:bg-[#0000EE]/90 dark:hover:bg-foreground/90 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
               >
                 Explore Roster
               </a>
               <a
                 href={CASE_STUDY_URL}
-                className="inline-flex h-12 items-center justify-center rounded-none border border-foreground/20 bg-background px-8 text-sm font-semibold tracking-wide text-foreground transition-colors hover:border-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+                className="inline-flex h-12 items-center justify-center whitespace-nowrap rounded-none border border-foreground/20 bg-background px-8 text-sm font-semibold tracking-wide text-foreground transition-colors hover:border-foreground hover:bg-muted focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
               >
                 See it run a real product
               </a>
@@ -151,7 +151,7 @@ export function RosterFeature() {
           </div>
 
           {/* How it works */}
-          <div className="border-t lg:border-t-0 border-foreground/20 divide-y divide-foreground/20 flex flex-col">
+          <div className="border-t xl:border-t-0 border-foreground/20 divide-y divide-foreground/20 flex flex-col">
             {HOW_IT_WORKS.map((item, i) => (
               <div
                 key={item.title}
